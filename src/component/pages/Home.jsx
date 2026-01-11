@@ -8,7 +8,7 @@ import Footer from "../layout/Footer";
 
 function Home() {
   return (
-    <><Navbar/>
+ 
     <div style={{ ...containerStyle, padding: "0 30px" }}>
 
       <header style={{
@@ -90,8 +90,7 @@ function Home() {
 
     
     </div>
-    <Footer/>
-    </>
+   
   );
 }
 

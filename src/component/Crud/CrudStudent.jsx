@@ -133,11 +133,7 @@ function CrudStudent() {
             ))}
           </tbody>
         </table>
-      </div>
-    </div>
-    <Footer/>
-    </>
-  );
-}
-
+      </div></div>
+    <Footer/></>
+  );}
 export default CrudStudent;

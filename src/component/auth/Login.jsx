@@ -14,8 +14,7 @@ export default function Login() {
   };
 
   return (
-    <>
-    <Navbar/>
+ 
     <div style={container}>
       <div style={loginBox}>
         <h3 style={subtitle}>Please enter your details</h3>
@@ -69,7 +68,7 @@ export default function Login() {
         </p>
       </div>
     </div>
-    <Footer/></>
+
   );
 }
 
